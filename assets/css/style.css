@@ -1,0 +1,90 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+h1{
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-size: 20px;
+    background-color:rgb(117, 152, 232);
+}
+.header{
+    border: 3px solid rgb(52, 68, 121);
+    background-color: rgb(160, 171, 230);
+    border-radius: 20px;
+    display: flex;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+.content{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    /* Aşağıdakileri ekle: */
+    width: 80%; /* İçeriğin ekranın %80'ini kaplamasını sağlar */
+    max-width: 900px; /* Ekran ne kadar büyürse büyüsün 900px'i geçmez */
+    margin: 0 auto; /* İçerik bloğunu sayfanın tam ortasına hizalar */
+}
+.content .about{
+    display: flex;
+    align-items: center;/* Resmi ve yazıları dikeyde tam ortalar */
+    padding: 20px;
+    width: 60%;
+    text-align: center; /* Metinlerin sola dayalı değil, ortalı durmasını sağlar */
+    margin: 50px; /* Üst kısımla arasına biraz nefes boşluğu bırakır */
+}
+
+.content .about img
+ {
+    width: 400px; /* Hocanınki gibi makul bir boyuta çeker, kendi göz zevkine göre değiştirebilirsin */
+    height:400px; 
+    background-color: rgb(87, 124, 124);
+    border-radius: 300px;
+    box-shadow: 10px 10px 15px gray;
+}
+
+.section{
+    width: 60%;
+}
+.section .card{
+    display: flex;
+    flex-direction: column;
+    background-color: antiquewhite;
+    border-radius: 20px;
+    padding: 5px 20px;
+    margin: 20px;
+    box-shadow: 10px 10px 15px gray;
+}
+.section .card .left{
+flex: 2;
+border: 3px solid darkgreen;
+}
+.section .card .right{
+    flex: 4;
+}
+.about .description{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+}
+.menu{
+    font-size: 20px;
+    font-weight: 800;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;/*aralarını dağıtmaya yarıyor en alta bakabilirsin */
+    font-size: 20px;
+    align-items: center;
+    padding: 30px;
+}
